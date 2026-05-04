@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="/admin_dash.css">
+</head>
+<body>
+   <div class="admin-dashboard">
+        <h2>Admin Panel</h2>
+        <ul>
+        <% @users.each do |user| %>
+            <li>
+            <%= user.username %> — 
+            <%= user.admin ? "Admin" : "User" %>
+            <% unless user == current_user %>
+                <form action="/users/<%= user.id %>/<%= user.admin ? 'demote' : 'promote' %>" method="post" style="display:inline;">
+                <button type="submit"><%= user.admin ? 'Demote' : 'Promote to Admin' %></button>
+                </form>
+            <% end %>
+            </li>
+        <% end %>
+        </ul>
+        <p>
+            <a href="/users">View All Users</a> |
+            <a href="/logout">Logout</a>
+        </p>
+    </div>
+</body>
+</html>

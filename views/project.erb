@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <% if @project %>
+    <title><%= @project.title %></title>
+  <% else %>
+    <title>Projects</title>
+  <% end %>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/projects.css">
+</head>
+
+<body>
+<div class="project-container">
+  <h1>Projects</h1>
+
+  <% if @project && request.path_info.include?("edit") %>
+  <h2>Edit Project</h2>
+  <form action="/projects/<%= @project.id %>" method="post">
+    <input type="text" name="title" value="<%= @project.title %>" required>
+    <textarea name="description"><%= @project.description %></textarea>
+    <button type="submit">Update</button>
+  </form>
+
+<% elsif @project && request.path_info.include?("projects/") %>
+  <div class="project-details">
+    <h2><%= @project.title %></h2>
+    <p><%= @project.description %></p>
+    <p>Owner: <%= @project.user.username %></p>
+    <% if current_user == @project.user || admin? %>
+      <a href="/projects/<%= @project.id %>/edit">Edit</a>
+      <form action="/projects/<%= @project.id %>/delete" method="post" style="display:inline;">
+        <button type="submit" class="delete-button">Delete</button>
+      </form>
+    <% end %>
+  </div>
+
+<% else %>
+  <h2>New Project</h2>
+  <form action="/projects" method="post">
+    <input type="text" name="title" placeholder="Project Title" required>
+    <textarea name="description" placeholder="Describe your project..."></textarea>
+    <button type="submit">Create Project</button>
+  </form>
+<% end %>
+    <h3>All Projects</h3>
+<div class="project-cards">
+  <% if @projects && @projects.any? %>
+    <% @projects.each do |project| %>
+      <div class="project-card">
+        <div class="card-header">
+          <a href="/projects/<%= project.id %>" class="project-title"><%= project.title %></a>
+          <span class="project-owner">by <%= project.user.username %></span>
+        </div>
+        <% if current_user == project.user || admin? %>
+          <div class="card-actions">
+            <a href="/projects/<%= project.id %>/edit" class="edit-button">Edit</a>
+            <form action="/projects/<%= project.id %>/delete" method="post">
+              <button type="submit" class="delete-button">Delete</button>
+            </form>
+          </div>
+        <% end %>
+      </div>
+    <% end %>
+  <% else %>
+    <p>No projects available.</p>
+  <% end %>
+</div>
+
+    
+    <p><a href="/">Back to Home</a></p>
+</div>
+</body>
+</html>

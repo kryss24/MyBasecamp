@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="/auth.css">
+</head>
+<body>
+    <div class="auth">
+        <h2>Create your account</h2>
+        <form action="/users" method="post">
+            <input type="text" name="username" placeholder="Username" required><br>
+            <input type="email" name="email" placeholder="Email" required><br>
+            <input type="password" name="password" placeholder="Password" required><br>
+            <div class="error">
+                <% if flash[:error] %>
+                    <%= flash[:error] %>
+                <% end %>
+            </div>
+            <button type="submit">Register</button>
+        </form>
+        <p>Already have an account? <a href="/login">Log in</a></p>
+        <p><a href="/">Home</a></p>
+    </div>
+</body>
+</html>

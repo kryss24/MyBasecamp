@@ -1,0 +1,17 @@
+<div class="dashboard">
+  <div class="dashboard-header">
+    <h2>Welcome, <%= @user.username %>!</h2>
+    <p>This is your dashboard.</p>
+    <a href="/logout" class="btn logout">Logout</a>
+  </div>
+
+  <div class="dashboard-info">
+    <p><strong>Email:</strong> <%= @user.email %></p>
+    <p><strong>Status:</strong> <%= @user.admin ? "Admin" : "User" %></p>
+  </div>
+
+  <div class="dashboard-actions">
+    <a href="/projects/new" class="btn primary">Create a New Project</a>
+    <a href="/users/<%= @user.id %>/delete" class="btn danger">Delete My Account</a>
+  </div>
+</div>

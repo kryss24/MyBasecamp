@@ -1,0 +1,47 @@
+.admin-dashboard * {
+    box-sizing: border-box;
+}
+
+.admin-dashboard body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.admin-dashboard h2 {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 16px;
+}
+
+.admin-dashboard ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.admin-dashboard li {
+    padding: 8px 16px;
+    border-bottom: 1px solid #ddd;
+}
+
+.admin-dashboard form {
+    display: inline;
+}
+
+.admin-dashboard button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+.admin-dashboard button:hover {
+    background-color: #45a049;
+}
+
+.admin-dashboard p {
+    padding: 12px 16px;
+    background-color: #f9f9f9;
+    border-top: 1px solid #ddd;
+}

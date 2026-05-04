@@ -1,0 +1,10 @@
+source 'https://rubygems.org'
+
+gem 'sinatra'
+gem 'activerecord', '~> 7.1'
+gem 'activesupport', '~> 7.1'
+gem 'sinatra-activerecord'
+gem 'sqlite3'
+gem 'bcrypt'
+gem 'rake'
+gem 'sinatra-flash'

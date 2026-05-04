@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title><%= @title || "MyBasecamp" %></title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/index.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>MyBasecamp</h2>
+      <nav>
+        <ul>
+          <li><a href="/signup">Sign Up</a></li>
+          <li><a href="/login">Log In</a></li>
+          <li><a href="/projects/new">View Projects</a></li>
+          <li><a href="/admin">Admin Panel</a></li>
+          <li><a href="/logout">Log Out</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <%= yield %>
+    </main>
+  </div>
+</body>
+</html>

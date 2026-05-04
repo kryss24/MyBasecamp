@@ -1,0 +1,25 @@
+.auth h2 {
+  color: #333;
+}
+
+.auth form input, .auth form button {
+  padding: 0.5em;
+  margin-bottom: 1em;
+  width: 100%;
+  max-width: 400px;
+}
+
+.auth button {
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.auth button:hover {
+  background-color: #0056b3;
+}
+.auth .error {
+  color: red;
+  font-weight: bold;
+}

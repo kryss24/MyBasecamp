@@ -1,0 +1,212 @@
+.project-container .container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.project-container * {
+  transition: all 0.2s ease-in-out;
+}
+
+
+/* body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f2f4f8;
+  margin: 0 auto;
+  padding: 2rem;
+  max-width: 800px;
+  color: #222;
+} */
+
+.project-container h1, .project-container h2, .project-container h3 {
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+.project-container form {
+  margin-bottom: 2rem;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.05);
+}
+
+.project-container input, .project-container textarea {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.7rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  background: #fafbfc;
+  transition: border 0.2s;
+}
+
+.project-container input:focus, .project-container textarea:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.project-container button {
+  background: #007bff;
+  color: #fff;
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.project-container button:hover {
+  background: #0056b3;
+}
+
+.project-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.project-container ul li {
+  background: #fff;
+  margin-bottom: 0.7rem;
+  padding: 1rem;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(44, 62, 80, 0.04);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.project-container ul li a {
+  color: #007bff;
+  margin-right: 1rem;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.project-container ul li a:hover {
+  text-decoration: underline;
+}
+
+.project-container form[style*="display:inline;"] {
+  display: inline;
+}
+
+.project-container .error, .project-container .flash-error {
+  color: #c0392b;
+  background: #fbeeea;
+  border: 1px solid #f5c6cb;
+  padding: 0.7rem 1rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.project-container p {
+  margin: 1rem 0;
+}
+
+@media (max-width: 600px) {
+  .project-container {
+    padding: 1rem;
+    max-width: 100%;
+  }
+  .project-container form, .project-container ul li {
+    padding: 1rem 0.5rem;
+  }
+}
+
+.project-container .project-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.project-container .project-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.2rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-container .project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.project-container .card-header {
+  margin-bottom: 1rem;
+}
+
+.project-container .project-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+.project-container .project-title:hover {
+  text-decoration: underline;
+}
+
+.project-container .project-owner {
+  display: block;
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-top: 0.25rem;
+}
+
+.project-container .card-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.project-container .edit-button {
+  background-color: #f3f4f6;
+  color: #374151;
+  padding: 0.5rem 0.75rem;
+  border: none;
+  border-radius: 4px;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.project-container .edit-button:hover {
+  background-color: #e5e7eb;
+}
+
+.project-container .delete-button {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.project-container .delete-button:hover {
+  background-color: #dc2626;
+}
+
+.project-container .project-card a.project-title:hover {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.project-container button:active {
+  transform: scale(0.98);
+}
+
+.project-container .project-details {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 1rem;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
